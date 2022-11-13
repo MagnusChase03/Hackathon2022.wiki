@@ -1,6 +1,7 @@
 ### Api Endpoints
 - /asssets/risks (GET)
 - /assets/returnRates (GET)
+- /assets/reccomend (GET)
 - /userProfile (POST)
 ```
 var newUserProfile = {
